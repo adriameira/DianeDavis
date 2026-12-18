@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diane E. Davis</title>
+<meta name="claude:search" content="Personal academic website for an urban planning scholar, with a short bio, research areas shown as photo cards, books with covers and buy links, and current projects. Each research area opens its own page listing journal articles and book chapters. Bold pink header, light grey ground, white rounded cards, Roboto type.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--pink:#dd265c;--pinkt:light-dark(#dd265c,#ff5c8a);--bg:light-dark(#f3f3f5,#141416);--page:light-dark(#fff,#1b1b1e);--card:light-dark(#fff,#232327);--ink:light-dark(#111,#eee);--muted:light-dark(#777,#a6a6ad);--line:light-dark(#e3e3e7,#333338)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Roboto,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1004px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--pink);color:#fff}
+header .bar{max-width:1320px;margin:0 auto;padding:0 clamp(20px,4.5vw,62px);height:60px;display:flex;align-items:center;justify-content:space-between}
+header a{color:#fff;text-decoration:none;font-weight:700}
+header .home{font-size:19px;letter-spacing:-.4px}
+header nav{display:flex;gap:10px;font-size:14px}
+header a:hover,header a:focus-visible{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--pinkt);outline-offset:3px}
+header a:focus-visible{outline-color:#fff}
+</style>
+<header><div class="bar">
+  <a class="home" href="#top">Diane E. Davis</a>
+  <nav><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="home">
+<style>
+.intro{padding:64px 0 54px}
+.intro h1{margin:0 0 16px;color:var(--pinkt);font-size:32px;line-height:1.05;font-weight:700;letter-spacing:.3px}
+.intro p{margin:0 0 1.25em;font-size:13.5px;line-height:1.3}
+.intro .lede{max-width:70ch;font-size:14px;line-height:1.35;margin-bottom:1.4em}
+.intro b{font-weight:700}
+section.block{padding-bottom:42px}
+section.block h2{margin:0;padding-top:18px;border-top:2px solid var(--pink);color:var(--pinkt);font-weight:400;font-size:31px;line-height:1.2}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 23px;margin-top:24px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+.rcard{display:block;background:var(--card);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.rcard:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgb(0 0 0/.08)}
+.rcard img{display:block;width:100%;aspect-ratio:490/248;object-fit:cover}
+.rcard div{padding:20px 15px 20px}
+.rcard h3{margin:0 0 6px;font-size:19px;font-weight:700;line-height:1.25}
+.rcard p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.3}
+</style>
+<div class="wrap">
+  <div class="intro" id="about">
+    <h1 id="top">Diane E. Davis</h1>
+    <p class="lede">Davis’s work bridges urban sociology, historical sociology, political economy, and planning theory, influencing debates on urbanization, development, informality, post-conflict cities, violence, climate change and political as well as ecological transition.</p>
+    <p><b>Charles Dyer Norton Professor of Regional Planning and Urbanism<br>Head of Publics, Master in Design Studies Program</b><br>@ Harvard Graduate School of Design</p>
+    <p><b>Co-director, Humanity’s Urban Future</b><br>@ Canadian Institute for Advanced Research Program</p>
+  </div>
+
+  <section class="block" id="research">
+    <h2>Research</h2>
+    <div class="grid" id="rgrid"></div>
+  </section>
+</div>
+
+<style>
+.book{background:var(--card);border-radius:12px;padding:20px 15px 22px;display:flex;flex-direction:column}
+.book img{display:block;width:184px;max-width:60%;aspect-ratio:197/297;object-fit:cover;margin:0 auto 22px;box-shadow:0 2px 8px rgb(0 0 0/.12)}
+.book h3{margin:0 0 14px;font-size:19px;font-weight:700;line-height:1.3;min-height:2.6em}
+.book p{margin:0 0 22px;color:var(--muted);font-size:13.5px;line-height:1.3;flex:1}
+.buy{display:block;background:var(--pink);color:#fff;border-radius:999px;text-align:center;font-weight:700;font-size:14px;padding:10px;min-height:40px}
+.buy:hover{filter:brightness(1.08)}
+.projects{margin-top:26px}
+.projects a{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:9px 0;font-size:13px;font-weight:700;min-height:40px}
+.projects a span:first-child{text-decoration:underline}
+.projects a span:last-child{color:var(--pinkt);font-weight:400;font-size:17px;padding-right:20px;transition:transform .2s}
+.projects a:hover span:last-child{transform:translateX(5px)}
+</style>
+<div class="wrap">
+  <section class="block" id="books">
+    <h2>Books</h2>
+    <div class="grid" id="bgrid"></div>
+  </section>
+
+  <section class="block" id="projects">
+    <h2>Current Projects</h2>
+    <div class="projects" id="plist"></div>
+  </section>
+</div>
+</main>
+
+<style>
+#sub{display:none;background:var(--page)}
+body.sub #home{display:none}body.sub #sub{display:block}body.sub{background:var(--page)}
+.shead{padding:60px 0 58px}
+.crumb{color:var(--pinkt);text-decoration:none;font-size:16px}
+.crumb:hover{text-decoration:underline}
+.shead h1{margin:6px 0 4px;color:var(--pinkt);font-size:clamp(26px,3.2vw,32px);line-height:1.15;font-weight:700;letter-spacing:.3px}
+.shead p{margin:0;color:var(--muted);font-size:14px}
+figure{margin:0}
+figure img{display:block;width:100%;aspect-ratio:1085/610;object-fit:cover}
+figcaption{text-align:center;color:var(--muted);font-size:14px;padding:8px 20px}
+.pubs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 60px;padding:50px 0 70px;align-items:start}
+@media(max-width:760px){.pubs{grid-template-columns:minmax(0,1fr)}}
+.pubs h2{margin:0 0 20px;color:var(--pinkt);font-size:26px;font-weight:700}
+.pubs .col>div+div{margin-top:44px}
+.pub{margin:0 0 22px;font-size:13.5px;line-height:1.3}
+.pub .t{font-weight:700}
+.pub a.t{text-decoration:underline}
+.pub .w{text-decoration:underline}
+</style>
+<main id="sub">
+  <div class="wrap shead">
+    <a class="crumb" href="#research">Research /</a>
+    <h1 id="stitle"></h1>
+    <p id="sdesc"></p>
+  </div>
+  <figure><img id="simg" alt=""><figcaption id="scap"></figcaption></figure>
+  <div class="wrap pubs" id="spubs"></div>
+</main>
+
+<style>
+footer{background:#000;color:#fff;text-align:center;font-size:14px;padding:10px 20px}
+footer a{color:#fff}
+</style>
+<footer id="contact">© Copyright 2026. All rights reserved. Designed by <a href="mailto:meira.adria@gmail.com">Adi Meira</a></footer>
+
+<script>
+{
+const R=[
+ {id:'urban-policy-and-planning',img:'urban',t:'Urban Policy and Planning',d:'Examination of inter- and intra-urbanization patterns and their relationship to the political economy of urban and national development',cap:'Aerial view of Mexico // Photo by Julie Ricard',
+  cols:[[['Journal Articles',[
+   [2021,'The Phenomenology of Change: How Conflict Drives Urban Transformation','with Nanke Verloo','https://doi.org/10.2148/benv.47.1.119','<i>Built Environment</i> vol. 47 no. 1: 119–135.'],
+   [2020,'Beyond appearances: Community activism and New York City’s High Line','with Stephen F. Gray','https://www.tandfonline.com/doi/full/10.1080/18626033.2019.1705586','<a href="https://www.tandfonline.com/journals/rjla20"><i>Journal of Landscape Architecture</i></a>, Volume 14, 2019 - <a href="https://www.tandfonline.com/toc/rjla20/14/3">Issue 3</a>'],
+   [2020,'Implementing a Progressive Urban Agenda through Innovations in the Design of Social Housing: Scalar Mismatches','with Maria Atuesta','https://www.tandfonline.com/doi/full/10.1080/14649357.2020.1803391','<i>Planning Theory and Practice</i> (August 2020).'],
+   [2017,'Informality and State Theory: Some Concluding Remarks','','https://journals.sagepub.com/doi/10.1177/0011392116657301','<i>Current Sociology</i> 65/2: 315–324. [referred]'],
+   [2017,'Expanding the Scope of Sustainability Planning: Lessons from Stockholm’s Congestion Charging Policy','with Amy Rader Olsson','https://www.cogitatiopress.com/urbanplanning/article/view/1028','<i>Urban Planning</i> (Volume 2, Issue 4): 81–92. [referred]'],
+   [2016,'Reflections on the Relations between Urbanization and Development: Past trajectories and future prospects','','https://www.tandfonline.com/doi/full/10.1080/12265934.2016.1143784','<i>International Journal on Urban Sciences</i>, vol. 20 no. 1: 1–14. [referred]'],
+   [2014,'Competing Globalizations in Mexico’s Historic Centre','','http://www.scapegoatjournal.org/docs/06/Scapegoat_06_Davis_Competing%20Globalizations.pdf','<i>Scapegoat</i> 6 (Special Issue on Mexico, DF/ NAFTA): 156–166'],
+   [2013,'Zero-Tolerance Policing, Stealth Real Estate Development, and the Transformation of Public Space: Evidence from Mexico City','','https://journals.sagepub.com/doi/abs/10.1177/0094582x12467761','<i>Latin American Perspectives</i> Volume 40 Issue 2 (March): 53–76'],
+   [2011,'The Right to Vision: A New Planning Praxis for Conflict Cities','with Tali Hatuka','https://journals.sagepub.com/doi/abs/10.1177/0739456x11404240','<i>Journal of Planning Education and Research</i>, vol. 20 (10): 1–17. [referred]'],
+   [2004,'Whither the Public Sphere: Local, National, and International Influences on the Planning of Downtown Mexico City, 1910-1950','','https://journals.sagepub.com/doi/10.1177/1206331204263364','<i>Space and Culture</i>, vol. 7 no. 2 (May): 1–29.']]]],
+  [['Book Chapters',[
+   [2024,'Making Room for Conflict: Agonistic Urbanism and the Struggle for a More Inclusive City','','https://mitpress.mit.edu/9781915609144/agonistic-assemblies/','In Markus Miessen (ed.), <i>Agonistic Assemblies: On the Spatial Politics of Horizontality</i>. Sternberg Press (in collaboration with MIT Press).'],
+   [2019,'The Future of Streets','with Andres Sevstuk','https://link.springer.com/chapter/10.1007/978-3-030-12381-9_29','In Luca Acci (ed.), <i>Mathematics of Urban Morphology</i>. Springer/Birkhauser publishers.'],
+   [2018,'Urban Transport and Transformative Change: Relations Between Processes and Outcomes','','https://global.oup.com/academic/product/transforming-urban-transport-9780190875718','In Diane E. Davis and Alan Altshuler (eds.), <i>Transforming Urban Transport</i>. Oxford University Press.'],
+   [2018,'Governmental Capacity and the Smart Mobility Transition','','https://www.emerald.com/books/edited-volume/11641/chapter-abstract/81543780/Governmental-Capacity-and-the-Smart-Mobility?redirectedFrom=fulltext','In Greg Marsden and Louise Reardon (eds.), <i>Governing the Smart Mobility Transition</i>. Elsevier, Ltd.'],
+   [2005,'Contending Planning Cultures and the Built Environment in Mexico City','','https://www.taylorfrancis.com/chapters/edit/10.4324/9780203826508-17/contending-planning-cultures-urban-built-environment-mexico-city-diane-davis','In Bishwapriya Sanyal (ed.), <i>Comparative Planning Cultures</i>. New York: Routledge.'],
+   [2004,'Reverberations: Mexico City’s 1985 Earthquake and the Transformation of the Capital','','https://academic.oup.com/book/41795/chapter-abstract/354503256?redirectedFrom=fulltext','In Lawrence Vale and Tom Campanella (eds.), <i>The Resilient City</i>. Oxford University Press.']]]]]},
+ {id:'cities-and-sovereignties',img:'cities',t:'Cities and Sovereignties',d:'Challenging assumptions and scales of sovereign power—shifting the lens from the nation to the urban, and from the legal to the illegal',cap:'Photo by Getty Images',
+  cols:[[['Journal Articles',[
+   [2025,'Deconstructing Sovereignty: Bare life, Territorial Power, and the Everyday Ecologies of Illiberal Governance','with Frank I. Müller','https://www.tandfonline.com/doi/full/10.1080/21622671.2025.2501082','<i>Territory, Politics, and Governance</i> vol. 13 no. 6: 775–772.'],
+   [2022,'The Pandemic and Organized Crime in Urban Latin America: New Sovereignty Arrangements or Business as Usual?','with Tina Hilgers','https://jied.lse.ac.uk/articles/10.31389/jied.134','<i>Journal of Illicit Economies and Development</i>, vol. 43 (3): 241–256. [referred]'],
+   [2020,'City, Nation, Network: Shifting Territorialities of Sovereignty and Urban Violence in the Global South','','https://www.cogitatiopress.com/urbanplanning/article/view/3095','<i>Urban Planning</i>, vol. 5, issue 3: 1–12. [referred]'],
+   [2010,'Irregular Armed Forces, Shifting Patterns of Commitment, and Fragmented Sovereignty in the Developing World','','https://www.jstor.org/stable/40587542','<i>Theory and Society</i>, Volume 39 Issue 3: 397–413.'],
+   [2009,'Non-State Armed Actors, New Imagined Communities, and Shifting Patterns of Sovereignty and Insecurity in the Modern World','','https://www.tandfonline.com/doi/abs/10.1080/13523260903059757','<i>Contemporary Security Policy</i> vol. 30 no. 2 (August): 221–245.']]]],
+  [['Book Chapters',[
+   [2022,'Rethinking Urban Publics through the Lens of Sovereignty: Material and Political Assemblages of Inclusive Urbanism','','https://direct.mit.edu/books/oa-edited-volume/5496/chapter/4003433/Rethinking-Urban-Publics-through-the-Lens-of','Pp. 87–104 in Anastasia Loukaitou-Sideris, Vinit Mukhija, and Kian Goh (eds.), <i>Just Urban Design: The Struggle for a Public City</i>. Cambridge: MIT Press'],
+   [2020,'Sovereignty and the Urban Question: Exploring the Material Foundations for Imagined Communities of Allegiance in Conflict Cities','','https://www.taylorfrancis.com/chapters/edit/10.4324/9781003021391-12/sovereignty-urban-question-diane-davis','Pp. 172–200 in Simon Goldhill (ed.), <i>Being Urban: Community, Conflict, and Belonging in the Middle East</i>. London and New York: Routledge. [referred]'],
+   [2017,'Violence, Fragmented Sovereignty, and Declining State Capacity: Rethinking the Legacies of Developmental Statism in Mexico','','https://www.cambridge.org/core/books/abs/states-in-the-developing-world/violence-fragmented-sovereignty-and-declining-state-capacity-rethinking-the-legacies-of-developmental-statism-in-mexico/E991FCBA1263AFC9B06CA41F5E0EBA4A','In Miguel Centeno, Atul Kohli, and Deborah Yashar (eds.), <i>State Building in the Developing World</i>. Cambridge University Press.']]]]]},
+ {id:'scale-space-and-governance',img:'scale',t:'Scale, Space, and Governance',d:'Study of power relations within and between social classes and the state, with a focus on how these dynamics take shape territorially',cap:'The People\'s Library at Occupy Wall Street // Photo by David Shankbone',
+  cols:[[['Journal Articles',[
+   [2020,'City, Nation, Network: Shifting Territorialities of Sovereignty and Urban Violence in the Global South','','https://www.cogitatiopress.com/urbanplanning/article/view/3095','<i>Urban Planning</i>, vol. 5, issue 3: 1–12. [referred]'],
+   [2020,'Implementing a Progressive Urban Agenda through Innovations in the Design of Social Housing: Scalar Mismatches','with Maria Atuesta','https://www.tandfonline.com/doi/full/10.1080/14649357.2020.1803391','<i>Planning Theory and Practice</i> (August 2020).'],
+   [2019,'Collective Property Rights and Social Citizenship: Recent Trends in Latin America','with José Carlos Fernández Salas','https://www.cambridge.org/core/journals/social-policy-and-society/article/abs/collective-property-rights-and-social-citizenship-recent-trends-in-urban-latin-america/F13ED1CF6D7754A439C579F9774122D4','<i>Social Policy and Society</i> Vol. 19, Issue 2: 319–330.'],
+   [2018,'The Politics of Informality: Methodological Innovations in the Study of Urban Governance.','','https://link.springer.com/article/10.1007/s12116-018-9273-2','<i>Studies in Comparative International Development</i> 53/3: 365–378. [referred]'],
+   [2017,'Expanding the Scope of Sustainability Planning: Lessons from Stockholm’s Congestion Charging Policy','with Amy Rader Olsson','https://www.cogitatiopress.com/urbanplanning/article/view/1028','<i>Urban Planning</i> (Volume 2, Issue 4): 81–92. [referred]'],
+   [1999,'The Power of Distance: Re-Theorizing Social Movements in Latin America','','https://www.jstor.org/stable/3108563','<i>Theory and Society</i>, vol. 24 no. 4 (August): 589–643.']]]],
+  [['Book Chapters',[
+   [2024,'Collective Consumption and Food System Complexity: Citizen Mobilization, Territorial Rescaling and Transformative Change','','https://www.atlas-tjes.org/index.php/tjes/article/view/382','In Gerardo del Cerro (ed.), <i>From Complex Systems to Transdisciplinary: Exploring Resilience, Sustainability and Knowledge Integration</i>. Charlotte, NC: Information Age Publishing.'],
+   [2024,'Boundary-work in Theory and Practice; The Need for Design Innovations to Counter the Rigidities of Conventional Social, Spatial, and Landscape Approaches to Water','','https://issuu.com/gsdharvard/docs/aqua_incognita_i_ii','Pp. 30–35 in Lorena Bello Gomez (ed.), <i>Agua Incognita I, II: Deciphering and Reimagining Liquidity in the Mexican Altiplano</i>. Harvard Graduate School of Design.'],
+   [2022,'Shifting Geographies of Activism and the Spatial Logics of Latin American Social Movements','with Taylor Davey','https://academic.oup.com/edited-volume/46262/chapter-abstract/405487441?redirectedFrom=fulltext','Chapter 40 in <i>The Oxford Handbook of Latin American Social Movements</i>, edited by Fernando Rossi. Oxford University Press.']]]]]},
+ {id:'insecurity-and-violence',img:'insecurity',t:'Insecurity and Violence',d:'Analysis of conflict emerging in the exercise of governance and in struggles over sovereignty',cap:'Photo by Adam Bezer',
+  cols:[[['Journal Articles',[
+   [2020,'City, Nation, Network: Shifting Territorialities of Sovereignty and Urban Violence in the Global South','','https://www.cogitatiopress.com/urbanplanning/article/view/3095','<i>Urban Planning</i>, vol. 5, issue 3: 1–12. [referred]'],
+   [2016,'The Production of Space and Violence in Cities of the Global South: Evidence from Latin America','','https://erevistas.uacj.mx/ojs/index.php/noesis/article/view/958','<i>Nóesis: Revista de Ciencias Sociales y Humanidades</i> (num. especial Enero–Julio): 1–15.'],
+   [2013,'Zero-Tolerance Policing, Stealth Real Estate Development, and the Transformation of Public Space: Evidence from Mexico City','','https://journals.sagepub.com/doi/abs/10.1177/0094582x12467761','<i>Latin American Perspectives</i> Volume 40 Issue 2 (March): 53–76. [referred]'],
+   [2006,'Undermining the Rule of Law: Democratization and the Dark Side of Police Reform in Mexico','','https://www.cambridge.org/core/journals/latin-american-politics-and-society/article/abs/undermining-the-rule-of-law-democratization-and-the-dark-side-of-police-reform-in-mexico/6461DB4DE7625C5D78C94A7372260873','<i>Latin American Politics and Society</i>, 48/1 (Spring): 55–86. [referred]']]]],
+  [['Book Chapters',[
+   [2020,'Urban Violence and the Spatial Question: The Built Environmental Correlates of (In)Security in Latin American Cities','','https://academic.oup.com/edited-volume/34259/chapter-abstract/290472744?redirectedFrom=fulltext&login=false','In <i>Oxford Handbook of Sociology in Latin America</i>, edited by Arturo Alvarado. Oxford University Press.'],
+   [2017,'Resilience, Security, and Spaces of Migrant Refuge','with Marianne Potvin','https://china.elgaronline.com/edcollchap/edcoll/9781785360480/9781785360480.00020.xml','In Philippe Bourbeau (ed.), <i>Handbook of Migration and Security</i>. Edward Elgar Press.'],
+   [2013,'Rescaling Security Strategies: State Tactics and Citizen Responses to Violence in Mexico City','with Guillermo Ruiz de Teresa','https://www.taylorfrancis.com/chapters/edit/10.4324/9780203107362-10/rescaling-security-strategies-diane-davis-guillermo-ruiz-de-teresa','In Randy K. Lippert and Kevin Walby (eds.), <i>Policing Cities: Securitization and Regulation in the 21st Century</i>. Routledge.']]]]]},
+ {id:'imagination-speculative-practice-and-urban-futuring',img:'imagination',t:'Imagination, Speculative Practice, and Urban Futuring',d:'Envisioning of alternative futures through critical planning methods',cap:'Mexico City // Photo by Evan Wise',
+  cols:[[['Journal Articles',[
+   [2026,'Speculation through Critical Cartography: Visualizing Forgotten Pasts in the Service of Alternative Future','with Johanna Hoffman','','<i>dérive</i>, in press.']]]],
+  [['Special Journal Issues',[
+   [2006,'The New Sociological Imagination','edited with Hector Raul Solis Gadea','https://www.jstor.org/stable/i20059675','Two Volume Special Issue of <i>The International Journal of Politics, Culture, and Society</i>. Springer Verlag Publishers.']]],
+   ['Book Chapters',[
+   [2016,'The Difficulties of Employing Utopian Thinking in Planning Practice: Lessons from the Just Jerusalem Project','','https://www.taylorfrancis.com/chapters/edit/10.4324/9781315545011-12/di%EF%AC%83culties-employing-utopian-thinking-planning-practice-lessons-jerusalem-project-diane-davis','Pp. 24–34 in Haripraya Rangan, Mee Kam NG, Libby Porter, and Jacqueline Chase (eds.), <i>Insurgencies and Revolutions: Reflections on John Friedmann’s Contributions to Planning Theory and Practice</i>. New York: Routledge.']]]]]}
+];
+
+const B=[
+ ['transport','Transforming Urban Transport (2018)','This books focuses in the origins and implementation pathways of  urban transport innovations that have recently been adopted in major, democratically governed world cities that are seeking to advance sustainability aims.','https://global.oup.com/academic/product/transforming-urban-transport-9780190875718'],
+ ['irregular','Irregular Armed Forces and their Role in Politics and State Formation (2003)','This volume suggest that the creation of the nation-state as a secure political entity rests as much on \'irregular\' as regular armed forces. For most of the \'developing\' world, the state\'s legitimacy has been difficult to achieve, constantly eroding or challenged by irregular armed forces within a country.','https://www.cambridge.org/core/books/irregular-armed-forces-and-their-role-in-politics-and-state-formation/51A52AB633371D5BB8A64958F38371E8'],
+ ['cities','Cities and Sovereignty (2011)','This volume examine the interrelationships of ethnic, racial, religious, and other identity conflicts over sovereignty and governance. Under what conditions do identity conflicts undermine the legitimacy and power of nation-states, empires, or urban authorities? Does the urban built environment play a role in remedying or exacerbating such conflicts? Case studies from the Middle East, Europe, and South and Southeast Asia advance our understanding of the origins and nature of urban conflict.','https://iupress.org/9780253222749/cities-and-sovereignty/'],
+ ['discipline','Discipline and Development (2004)','Revealing that the key to successful economic development in late industrializers rests in the state\'s capacity to discipline capitalists, this study sheds light on why certain countries (South Korea and Taiwan) have the capacity to discipline capitalists, while others (Mexico and Argentina) find themselves at the receiving end of industrialists\' political and economic power. Closer examination of middle classes reveals the extent to which they achieve sufficient political sway in politics and society.','https://www.cambridge.org/core/books/discipline-and-development/B4102DC95F090116E57C306BB3575C90'],
+ ['leviathan','Urban Leviathan (1994)','The social and economic demand of the working classes and the desires of Mexico\'s ruling Partido Revolucionario Institutional (PRI) have led to gravely diminished services, exorbitant infrastructural expenditures, and counter-productive use of geographic space. Examining the political forces behind the thwarted attempts to provide transportation in the downtown and sprawling outer residential areas, Davis analyzes the maneuverings of local and national politicians, foreign investors, middle classes, agency bureaucrats, and various factions of the PRI.','https://tupress.temple.edu/books/urban-leviathan']
+];
+
+const P=[
+ ['Domain Head, Master in Design Studies, Publics @ Harvard Graduate School of Design','https://www.gsd.harvard.edu/offices-and-facilities/advanced-studies-programs/programs/design-studies/mdes-program-domains/publics/'],
+ ['Principal Investigator, Mexico City Initiative @ Harvard Graduate School of Design','https://www.gsd.harvard.edu/project/mexican-cities-initiative/'],
+ ['Faculty Affiliate, Bloomberg Center for Cities @ Harvard Kennedy School','https://cities.harvard.edu/'],
+ ['Co-Chair, Mexico Faculty Committee @ David Rockefeller Center for Latin American Studies, Harvard','https://www.drclas.harvard.edu'],
+ ['Co-Director, Humanity\'s Urban Future @ Canadian Institute for Advanced Research (CIFAR)','https://cifar.ca/']
+];
+
+const $=i=>document.getElementById(i);
+$('rgrid').innerHTML=R.map(r=>`<a class="rcard" href="#${r.id}"><img src="${r.img}.jpg" alt="${r.cap.replace(/"/g,'&quot;')}" loading="lazy"><div><h3>${r.t}</h3><p>${r.d}</p></div></a>`).join('');
+$('bgrid').innerHTML=B.map(b=>`<div class="book"><img src="book-${b[0]}.jpg" alt="Cover of ${b[1]}" loading="lazy"><h3>${b[1]}</h3><p>${b[2]}</p><a class="buy" href="${b[3]}" target="_blank" rel="noopener">Buy</a></div>`).join('');
+$('plist').innerHTML=P.map(p=>`<a href="${p[1]}" target="_blank" rel="noopener"><span>${p[0]}</span><span aria-hidden="true">→</span></a>`).join('');
+
+const pub=([y,t,w,u,s])=>`<div class="pub">${y}<br>${u?`<a class="t" href="${u}" target="_blank" rel="noopener">${t}</a>`:`<span class="t">${t}</span>`}${w?` ${u?`<a class="w" href="${u}" target="_blank" rel="noopener">(${w})</a>`:`(${w})`}`:''}<br>${s}</div>`;
+const home=document.title;
+function route(){
+  const h=location.hash.slice(1), r=R.find(x=>x.id===h);
+  document.body.classList.toggle('sub',!!r);
+  if(r){
+    $('stitle').textContent=r.t;$('sdesc').textContent=r.d;
+    $('simg').src=`${r.img}.jpg`;$('simg').alt=r.cap;$('scap').textContent=r.cap;
+    $('spubs').innerHTML=r.cols.map(c=>`<div class="col">${c.map(([h,l])=>`<div><h2>${h}</h2>${l.map(pub).join('')}</div>`).join('')}</div>`).join('');
+    document.title=`${home} - ${r.t}`;window.scrollTo(0,0);
+  }else{
+    document.title=home;
+    const el=h&&document.getElementById(h);
+    if(el)el.scrollIntoView();else if(!h)window.scrollTo(0,0);
+  }
+}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
