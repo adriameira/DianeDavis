@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--pink:#dd265c;--pinkt:light-dark(#dd265c,#ff5c8a);--bg:light-dark(#f3f3f5,#141416);--page:light-dark(#fff,#1b1b1e);--card:light-dark(#fff,#232327);--ink:light-dark(#111,#eee);--muted:light-dark(#777,#a6a6ad);--line:light-dark(#e3e3e7,#333338)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--pink:#dd265c;--pinkt:light-dark(#dd265c,#ff5c8a);--bg:light-dark(#f3f3f5,#141416);--page:light-dark(#fff,#1b1b1e);--card:light-dark(#fff,#232327);--ink:light-dark(#111,#eee);--muted:light-dark(#777,#a6a6ad);--line:light-dark(#e3e3e7,#333338)}
+:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Roboto,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
@@ -23,7 +23,7 @@ a{color:inherit}
 
 <style>
 header{position:sticky;top:0;z-index:5;background:var(--pink);color:#fff}
-header .bar{max-width:1320px;margin:0 auto;padding:0 clamp(20px,4.5vw,62px);height:60px;display:flex;align-items:center;justify-content:space-between}
+header .bar{max-width:1004px;margin:0 auto;padding:0 20px;height:60px;display:flex;align-items:center;justify-content:space-between}
 header a{color:#fff;text-decoration:none;font-weight:700}
 header .home{font-size:19px;letter-spacing:-.4px}
 header nav{display:flex;gap:10px;font-size:14px}
@@ -33,7 +33,7 @@ header a:focus-visible{outline-color:#fff}
 </style>
 <header><div class="bar">
   <a class="home" href="#top">Diane E. Davis</a>
-  <nav><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#about">About</a><a href="mailto:ddavis@gsd.harvard.edu">Contact</a></nav>
 </div></header>
 
 <main id="home">
@@ -128,7 +128,7 @@ figcaption{text-align:center;color:var(--muted);font-size:14px;padding:8px 20px}
 footer{background:#000;color:#fff;text-align:center;font-size:14px;padding:10px 20px}
 footer a{color:#fff}
 </style>
-<footer id="contact">© Copyright 2026. All rights reserved. Designed by <a href="mailto:meira.adria@gmail.com">Adi Meira</a></footer>
+<footer id="contact">© Copyright 2026. All rights reserved. Designed by <a href="https://a-meira.com" target="_blank" rel="noopener">Adria Meira</a></footer>
 
 <script>
 {
